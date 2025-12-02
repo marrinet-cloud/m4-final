@@ -1,0 +1,9 @@
+this is my html&css module final project. the assignment was to take a figma design template of a personal portfolio and copy it into code then to personalize it and make it my own. 
+this was a fun real life project that practiced skills I can see myself using in the future. I myself dont have a lot of coding history or enough for a personal portfolio, but i will definetly be keeping the template ive built 
+and adding onto it as my career progresses. this webpage was built using html&css in VScode and can be opened using live server. My focus with this project was to simply learn how to export the elements from 
+the template in figma and what they mean in terms of transfering them into code. I was able to add fonts from figma, images, match exact colors, and figure out gaps and sizing in different areas. watching the template come to life
+from the code was the type of thing I want to do in the future. I added my own placeholders in the image area its blank because I want to add a professional one closer to the time I will be an actual professional. I also
+added a bunch of coding temple logos that I plan to replace with actual partners when I have them. again my focus was to learn how extract from and use the figma design so the colors are also pretty exact from the template.
+as well as all of the quotes and filler text. I really like the format of the figma design and personally wouldn't change or add much in my own profile I might add some hover effects to enlarge some of the picture and quotes 
+and the change the colors of the icons before selecting one just because I think those are cool. otherwise the personalizations would come from the work I produced and themes I can build around those. 
+I will also be recording and submitting a video presenting the webpage, I hope you enjoy
